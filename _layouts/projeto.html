@@ -81,6 +81,29 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </section>
     {% endif %}
 
+
+{% if page.images and page.images.size > 0 %}
+<section class="project-gallery-section" aria-label="Galeria do projeto">
+    <div class="section-heading section-heading--left">
+        <h2 data-en="Gallery" data-pt="Galeria">Galeria</h2>
+    </div>
+
+    <div class="project-gallery">
+        {% for img in page.images %}
+            {% if img != project_image %}
+            <figure class="project-gallery-item">
+                <a href="{{ img }}" target="_blank" rel="noopener" title="{{ page.title }} — {{ forloop.index }}">
+                    <img src="{{ img }}"
+                         alt="{{ page.title | escape }} — imagem {{ forloop.index }}"
+                         loading="lazy">
+                </a>
+            </figure>
+            {% endif %}
+        {% endfor %}
+    </div>
+</section>
+{% endif %}
+
     <section class="project-content-section">
         <h2 data-en="Overview" data-pt="Visão geral">Visão geral</h2>
         <div class="post-content">
@@ -95,7 +118,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <div class="contact-panel contact-panel--featured">
             <div class="contact-intro">
-                <div class="contact-status contact-status--centered">
                     <span data-en="Open to opportunities" data-pt="Aberto a oportunidades">Aberto a oportunidades</span>
                 </div>
             </div>
