@@ -3,7 +3,7 @@
 {% assign description_source = page.description | default: page.excerpt | default: site.description | strip_html | truncate: 160 | escape %}
 {% assign canonical_url = page.canonical_url | default: page.url | absolute_url %}
 {% assign og_type = page.og_type | default: layout.og_type | default: "website" %}
-{% assign og_image = page.image | default: '/assets/particles.png' %}
+{% assign og_image = page.image | default: '/assets/katalogo-0.png' %}
 {% assign og_locale = 'pt_BR' %}
 {% if page.lang == 'en' %}
   {% assign og_locale = 'en_US' %}
