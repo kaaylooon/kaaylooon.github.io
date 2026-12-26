@@ -5,7 +5,7 @@ stack: "Python · Flask · PostgreSQL · Bootstrap"
 status: "Concluído"
 featured: true
 home: true
-image: "/assets/katalogo-0.png"
+image: "/assets/2026-12-26\ \ -\ \ 10h01m.png"
 images:
   - "/assets/katalogo-1.png"
   - "/assets/katalogo-2.png"
@@ -22,14 +22,6 @@ images:
   - "/assets/katalogo-13.png"
   - "/assets/katalogo-14.png"
   - "/assets/katalogo-15.png"
-  - "/assets/katalogo-16.png"
-  - "/assets/katalogo-17.png"
-  - "/assets/katalogo-18.png"
-  - "/assets/katalogo-19.png"
-  - "/assets/katalogo-20.png"
-  - "/assets/katalogo-21.png"
-  - "/assets/katalogo-22.png"
-  - "/assets/katalogo-23.png"
 repo: "https://github.com/kaaylooon/Katalogo"
 description: "Serviço web que permite adicionar, listar e remover serviços/negócios locais. O Katálogo tem todos os componentes: comentários, avaliações, localização, informações sobre o negócio e etc."
 ---
